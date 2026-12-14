@@ -11,6 +11,7 @@ For players who already have the matching Steam game 1.0.2, Together 5.5.8 and C
 
 ### Your choices
 
+- **CatPatch Saved Keys** restores your own saved Reject Kiss, Emote Wheel and Kiss bindings on startup. Pick it and click **Update** once. It requires the matching CatPatch build and does not install CatPatch. Applying Merix controls is optional.
 - **QoL Unknown** downloads directly from [its author](https://github.com/jimmyking9999999/QoL-Unknown/releases/tag/v1.1.7). **Console Macro Escapes** is available here.
 - **View Merix controls** lets you preview the optional preset. Start the game once with your mods and close it first. **Restore my controls** brings back your previous settings files.
 - **Restore last update** reverses the previous mod update. Only install software from publishers you trust.
