@@ -1,0 +1,21 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "fullName": "DkASG-26 × 12",
+  "description": "12 rounds for DkASG-26.",
+  "weight": 0.35,
+  "value": 15,
+  "recognition": 10,
+  "capacity": 12,
+  "type": "regular",
+  "magazineType": [
+    "basewars.dkasg26"
+  ],
+  "ammoTypes": [
+    "nf.12gaugeslug"
+  ],
+  "nonEmptySpritePath": "loaded"
+}

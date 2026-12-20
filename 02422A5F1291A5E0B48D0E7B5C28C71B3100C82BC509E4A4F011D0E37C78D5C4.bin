@@ -1,0 +1,21 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "fullName": "JU-DK Mutant 350-round drum",
+  "description": "A refillable 350-round 5.56 drum for the JU-DK Mutant.",
+  "weight": 0.95,
+  "value": 52,
+  "recognition": 11,
+  "capacity": 350,
+  "type": "regular",
+  "magazineType": [
+    "basewars.judkmutant"
+  ],
+  "ammoTypes": [
+    "556round"
+  ],
+  "nonEmptySpritePath": "loaded"
+}

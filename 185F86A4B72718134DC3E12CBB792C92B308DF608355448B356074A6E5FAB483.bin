@@ -1,0 +1,21 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "fullName": "JUMG-1 Mk II 300-round drum",
+  "description": "A refillable 300-round 5.56 drum for the JUMG-1 Mk II.",
+  "weight": 0.95,
+  "value": 52,
+  "recognition": 11,
+  "capacity": 300,
+  "type": "regular",
+  "magazineType": [
+    "basewars.jumg1mkii"
+  ],
+  "ammoTypes": [
+    "556round"
+  ],
+  "nonEmptySpritePath": "loaded"
+}

@@ -1,0 +1,19 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "fullName": "BaseWars 5.56 carrier",
+  "description": "A yellow supply case that stores up to 24 loose 5.56 rounds.",
+  "weight": 0.4,
+  "value": 31,
+  "recognition": 10,
+  "capacity": 24,
+  "type": "regular",
+  "magazineType": [],
+  "ammoTypes": [
+    "556round"
+  ],
+  "nonEmptySpritePath": "loaded"
+}

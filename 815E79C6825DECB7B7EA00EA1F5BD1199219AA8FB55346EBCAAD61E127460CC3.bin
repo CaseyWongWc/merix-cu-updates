@@ -1,0 +1,66 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "fullName": "JU-DK Mutant",
+  "description": "The Mk III prototype pairs tight spread and rapid fire with a 6x-style optic and a choice of single or twin drums.",
+  "weight": 3.75,
+  "value": 116,
+  "recognition": 12,
+  "feedType": "Magazine",
+  "internalCapacity": 1,
+  "ammoTypes": [
+    {
+      "round": "556round",
+      "structureDamage": 47,
+      "animalDamage": 53,
+      "playerDamage": {
+        "traumaAmount": 2.43,
+        "pain": 27,
+        "adrenaline": 13.5,
+        "skinDamage": 18.36,
+        "muscleDamage": 30.24,
+        "bleedAmount": 10.8,
+        "wearableDamage": 0.27,
+        "shrapnelChance": 0.216,
+        "dislocationChance": 0.081,
+        "fractureChance": 0.135,
+        "internalBleed": 4.86,
+        "brainDamage": 9.72,
+        "disfigureChance": 0.297
+      },
+      "knockback": 3.2,
+      "muzzleRise": 4.1,
+      "verticalSpread": 0.012,
+      "pellets": 2,
+      "loudness": 6.5,
+      "conditionLoss": 0.00115,
+      "caseless": false
+    }
+  ],
+  "desiredGasTime": 0.06186,
+  "spawnUnracked": true,
+  "fireModes": [
+    0,
+    2,
+    3
+  ],
+  "magazineType": [
+    "basewars.judkmutant"
+  ],
+  "barrelOffset": 0.18,
+  "normalTexturePath": "normal",
+  "rackedTexturePath": "racked",
+  "shootAudioPath": "../nf.vector/shoot.ogg",
+  "rackAudioPath": "../nf.mp5/rack.ogg",
+  "unrackAudioPath": "../nf.mp5/unrack.ogg",
+  "magazineTexturesPath": {
+    "basewars.judkmutantmag100": "mag100",
+    "basewars.judkmutantmag350": "mag350",
+    "basewars.judkmutantmag500": "mag500",
+    "basewars.judkmutantmag1000": "mag1000"
+  },
+  "ppu": 14
+}

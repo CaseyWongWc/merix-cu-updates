@@ -1,0 +1,21 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "fullName": "DkH-16 Field Rotary 100-round box",
+  "description": "A refillable 100-round 5.56 box for the DkH-16 Field Rotary.",
+  "weight": 0.6,
+  "value": 31,
+  "recognition": 11,
+  "capacity": 100,
+  "type": "regular",
+  "magazineType": [
+    "basewars.dkh16"
+  ],
+  "ammoTypes": [
+    "556round"
+  ],
+  "nonEmptySpritePath": "loaded"
+}

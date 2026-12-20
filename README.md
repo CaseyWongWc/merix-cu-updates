@@ -1,25 +1,34 @@
-# Merix Update for Casualties: Unknown
+# Merix Online 1.2
 
-**[Download Merix Update for Windows](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip)**
+**[Download the Windows launcher](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip)** · [SHA-256 checksum](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip.sha256)
 
-For players who already have the matching Steam game 1.0.2, Together 5.5.8 and CUCoreLib 1.2. Requires [PowerShell 7 from Microsoft](https://learn.microsoft.com/powershell/scripting/install/install-powershell-on-windows).
+For **Casualties: Unknown 1.1.0**, Together **5.5.9**, CUCoreLib **1.2.1** and BepInEx. Install the matching game and required mods first. Only approved add-ons, an optional controls preset and the launcher are distributed here.
 
-1. Close the game. Right-click the ZIP, choose **Extract All** and keep the folder outside Steam.
-2. Double-click **Start Merix.cmd**. Check that the folder shown contains CasualtiesUnknown.exe.
-3. Pick your mods and click **Update**. Tick **Auto-update** to keep the selected installed mods current.
-4. Open **Start Merix.cmd** each time you play, then click **Play on Steam**. Launching through Steam alone skips the check.
+### First time
 
-### Your choices
+1. Save and close CU. Download the small launcher ZIP above, right-click **Extract All** and keep the folder outside Steam. Install [Microsoft PowerShell 7](https://learn.microsoft.com/powershell/scripting/install/install-powershell-on-windows) if prompted.
+2. Double-click **Start Merix.cmd**. Check that the game folder contains **CasualtiesUnknown.exe**. Leave the update source as supplied.
+3. Tick **Merix main menu** and click **Update**. To keep two editable setups, select **My setup / Merix** and **Create Merix copy**. Switch to Merix before adding more mods.
+4. Pick the extras you want. Scroll for the full list. Click **Update**. A red row tells you which version you need or which local change was preserved.
+5. Tick **Auto-update** if you want selected installed mods updated each time you open Merix. Start the launcher before playing and use **Play on Steam**. Keep the launcher open for in-game requests.
 
-- **CatPatch Saved Keys** restores your own saved Reject Kiss, Emote Wheel and Kiss bindings on startup. Pick it and click **Update** once. It requires the matching CatPatch build and does not install CatPatch. Applying Merix controls is optional.
-- **QoL Unknown** downloads directly from [its author](https://github.com/jimmyking9999999/QoL-Unknown/releases/tag/v1.1.7). **Console Macro Escapes** is available here.
-- **View Merix controls** lets you preview the optional preset. Start the game once with your mods and close it first. **Restore my controls** brings back your previous settings files.
-- **Restore last update** reverses the previous mod update. Only install software from publishers you trust.
-- [N1kta Map](https://www.nexusmods.com/scavprototype/mods/1235) and other mods are separate. Existing copies stay in place.
+Already have the online launcher? Your existing update address still works on the matching build. Extract 1.2 once into a new folder for dependency checks, the in-game menu and setup switching. No full pack download is needed. The original 1.0.2 / Together 5.5.8 / Core 1.2 build has its own smaller classic list in launcher 1.2.
 
-The launcher checks the signed release and file hashes. No background service. No game, saves, account credentials or private signing key are included. Keep the MerixUpdates and MerixMenu/LocalState folders private.
+### From the CU title screen
 
-Already on the offline launcher? Extract this online edition once into a separate folder. Its update source is built in.
+- **Merix Updates → Download updates and quit** checks your selected installed add-ons. Review the verified downloads, then choose **Quit CU and install** or cancel. The launcher waits for a normal exit. Reopen CU after the launcher confirms success.
+- **Apply Merix controls** opens a preview in the launcher. Use Alt+Tab. Edit your keys in CU any time. **Reset to Merix current** reapplies the latest published bindings. **Restore my controls** restores the original settings files and archives later edits. Mod updates leave controls alone.
+- **My setup / Merix folders** lets you open either folder. Switch with CU closed. The Merix copy starts with your own BepInEx files, including local configs. Both setups share one Steam game, saves, game-wide bindings and a download cache. Restore applied controls before switching, then review your selection and auto-update preference.
+- **Copy download link** copies this page. If the launcher is closed, open **Start Merix.cmd** within ten minutes. A Steam-only launch skips automatic updates.
 
-**Launcher 1.1 SHA-256**  
-DC0D93FF9EBF555C02581CB27BD1F2AD0986C60CA851B617E96F7D9F22B6C4E6
+### What you can add
+
+- **Base Wars 0.2.0** brings seven shotguns, five chainguns and matching ammunition assets. Requires New Firearms 2.0.5 with Gun Minigame. Match your host's files before joining.
+- **Gun controls** also require CuHotbar 1.1.4. Optional helpers include console macro escapes, CatPatch saved keys, multiplayer saves, skins, clothing sync, NPC cleanup, prosthetics slots and recovery fixes. Use matching prerequisites from the list. More NPCs Expanded support is pinned to 1.4.0.0.
+- **QoL 1.1.9** comes directly from [the author's release](https://github.com/jimmyking9999999/QoL-Unknown/releases/tag/v1.1.9). Install it before choosing Multiplayer saves. Other third-party mods need separate installation.
+
+### Recovery
+
+Keep **MerixUpdates** and **MerixMenu/LocalState** for local backups. After an interrupted switch choose **Finish switch** before playing. Use **Restore last update** for the active setup to undo a mod update. Keep backups of your own saves. Share the download link, never your game folders or personal data.
+
+Updates are signed and downloaded by file hash. This launcher has no background service. It does not automatically join a lobby, install unknown mods from another player, or upload your local files.

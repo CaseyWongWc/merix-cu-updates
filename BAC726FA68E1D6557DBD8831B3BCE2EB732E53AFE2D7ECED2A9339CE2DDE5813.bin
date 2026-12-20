@@ -1,0 +1,21 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "fullName": "DkH-17 Heavy Rotary 300-round box",
+  "description": "A refillable 300-round 5.56 box for the DkH-17 Heavy Rotary.",
+  "weight": 0.95,
+  "value": 52,
+  "recognition": 11,
+  "capacity": 300,
+  "type": "regular",
+  "magazineType": [
+    "basewars.dkh17"
+  ],
+  "ammoTypes": [
+    "556round"
+  ],
+  "nonEmptySpritePath": "loaded"
+}

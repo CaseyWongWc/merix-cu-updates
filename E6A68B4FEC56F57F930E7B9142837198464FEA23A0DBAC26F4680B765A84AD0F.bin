@@ -1,0 +1,62 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "fullName": "DkH-17 Heavy Rotary",
+  "description": "A heavier field rotary with a reinforced shroud and a deep magazine box.",
+  "weight": 3.65,
+  "value": 113,
+  "recognition": 12,
+  "feedType": "Magazine",
+  "internalCapacity": 1,
+  "ammoTypes": [
+    {
+      "round": "556round",
+      "structureDamage": 62,
+      "animalDamage": 69,
+      "playerDamage": {
+        "traumaAmount": 3.195,
+        "pain": 35.5,
+        "adrenaline": 17.75,
+        "skinDamage": 24.14,
+        "muscleDamage": 39.76,
+        "bleedAmount": 14.2,
+        "wearableDamage": 0.355,
+        "shrapnelChance": 0.284,
+        "dislocationChance": 0.106,
+        "fractureChance": 0.177,
+        "internalBleed": 6.39,
+        "brainDamage": 12.78,
+        "disfigureChance": 0.391
+      },
+      "knockback": 3.2,
+      "muzzleRise": 5.8,
+      "verticalSpread": 0.015,
+      "pellets": 2,
+      "loudness": 6.5,
+      "conditionLoss": 0.00115,
+      "caseless": false
+    }
+  ],
+  "desiredGasTime": 0.06857,
+  "spawnUnracked": true,
+  "fireModes": [
+    0,
+    2,
+    3
+  ],
+  "magazineType": [
+    "basewars.dkh17"
+  ],
+  "barrelOffset": 0.18,
+  "normalTexturePath": "normal",
+  "rackedTexturePath": "racked",
+  "rackAudioPath": "../nf.mp5/rack.ogg",
+  "unrackAudioPath": "../nf.mp5/unrack.ogg",
+  "magazineTexturesPath": {
+    "basewars.dkh17mag300": "mag300"
+  },
+  "ppu": 15
+}

@@ -1,0 +1,23 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "fullName": "DkA-16 × 24",
+  "description": "24 rounds for DkA-16.",
+  "weight": 0.35,
+  "value": 15,
+  "recognition": 10,
+  "capacity": 24,
+  "type": "regular",
+  "magazineType": [
+    "basewars.dka16"
+  ],
+  "ammoTypes": [
+    "12gauge",
+    "nf.12gaugebird",
+    "nf.12gaugeslug"
+  ],
+  "nonEmptySpritePath": "loaded"
+}

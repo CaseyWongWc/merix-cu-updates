@@ -1,0 +1,62 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "fullName": "DkH-16 Field Rotary",
+  "description": "A light field rotary with a short barrel cluster and a compact box feed.",
+  "weight": 2.7,
+  "value": 84,
+  "recognition": 12,
+  "feedType": "Magazine",
+  "internalCapacity": 1,
+  "ammoTypes": [
+    {
+      "round": "556round",
+      "structureDamage": 58,
+      "animalDamage": 64,
+      "playerDamage": {
+        "traumaAmount": 2.97,
+        "pain": 33,
+        "adrenaline": 16.5,
+        "skinDamage": 22.44,
+        "muscleDamage": 36.96,
+        "bleedAmount": 13.2,
+        "wearableDamage": 0.33,
+        "shrapnelChance": 0.264,
+        "dislocationChance": 0.099,
+        "fractureChance": 0.165,
+        "internalBleed": 5.94,
+        "brainDamage": 11.88,
+        "disfigureChance": 0.363
+      },
+      "knockback": 3.2,
+      "muzzleRise": 5.5,
+      "verticalSpread": 0.018,
+      "pellets": 2,
+      "loudness": 6.5,
+      "conditionLoss": 0.00115,
+      "caseless": false
+    }
+  ],
+  "desiredGasTime": 0.075,
+  "spawnUnracked": true,
+  "fireModes": [
+    0,
+    2,
+    3
+  ],
+  "magazineType": [
+    "basewars.dkh16"
+  ],
+  "barrelOffset": 0.18,
+  "normalTexturePath": "normal",
+  "rackedTexturePath": "racked",
+  "rackAudioPath": "../nf.mp5/rack.ogg",
+  "unrackAudioPath": "../nf.mp5/unrack.ogg",
+  "magazineTexturesPath": {
+    "basewars.dkh16mag100": "mag100"
+  },
+  "ppu": 17
+}

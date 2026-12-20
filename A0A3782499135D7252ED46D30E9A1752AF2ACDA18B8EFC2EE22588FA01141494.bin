@@ -1,0 +1,21 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "fullName": "JU-DK Mutant 1000-round paired drums",
+  "description": "Two drums on one mount. Holds 1000 rounds total.",
+  "weight": 2.1,
+  "value": 110,
+  "recognition": 11,
+  "capacity": 1000,
+  "type": "regular",
+  "magazineType": [
+    "basewars.judkmutant"
+  ],
+  "ammoTypes": [
+    "556round"
+  ],
+  "nonEmptySpritePath": "loaded"
+}

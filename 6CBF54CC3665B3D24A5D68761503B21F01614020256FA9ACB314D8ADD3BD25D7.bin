@@ -1,0 +1,63 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "fullName": "JUMG-1 Drum LMG",
+  "description": "A drum-fed LMG that burns through loose 5.56 fast. Short bursts are easier to keep on target.",
+  "weight": 3,
+  "value": 93,
+  "recognition": 12,
+  "feedType": "Magazine",
+  "internalCapacity": 1,
+  "ammoTypes": [
+    {
+      "round": "556round",
+      "structureDamage": 93,
+      "animalDamage": 103,
+      "playerDamage": {
+        "traumaAmount": 4.77,
+        "pain": 53,
+        "adrenaline": 26.5,
+        "skinDamage": 36.04,
+        "muscleDamage": 59.36,
+        "bleedAmount": 21.2,
+        "wearableDamage": 0.53,
+        "shrapnelChance": 0.424,
+        "dislocationChance": 0.159,
+        "fractureChance": 0.265,
+        "internalBleed": 9.54,
+        "brainDamage": 19.08,
+        "disfigureChance": 0.583
+      },
+      "knockback": 3.2,
+      "muzzleRise": 4.8,
+      "verticalSpread": 0.062,
+      "pellets": 1,
+      "loudness": 6.5,
+      "conditionLoss": 0.00115,
+      "caseless": false
+    }
+  ],
+  "desiredGasTime": 0.06486,
+  "spawnUnracked": true,
+  "fireModes": [
+    0,
+    2,
+    3
+  ],
+  "magazineType": [
+    "basewars.jumg1"
+  ],
+  "barrelOffset": 0.18,
+  "normalTexturePath": "normal",
+  "rackedTexturePath": "racked",
+  "shootAudioPath": "../nf.mp5/shoot.ogg",
+  "rackAudioPath": "../nf.mp5/rack.ogg",
+  "unrackAudioPath": "../nf.mp5/unrack.ogg",
+  "magazineTexturesPath": {
+    "basewars.jumg1mag300": "mag300"
+  },
+  "ppu": 18
+}
