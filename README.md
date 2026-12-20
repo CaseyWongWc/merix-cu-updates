@@ -1,8 +1,12 @@
-# Merix Online 1.2.1
+# Merix Online 1.2.1 + Extras
 
 **[Download the Windows launcher](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip)** · [SHA-256 checksum](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip.sha256)
 
 For **Casualties: Unknown 1.1.0**, Together **5.5.9**, CUCoreLib **1.2.1** and BepInEx. Install the matching game and required mods first. Only approved add-ons, an optional controls preset and the launcher are distributed here.
+
+### Already playing?
+
+If **Extra mods** is missing, extract the small updated launcher ZIP into a separate permanent folder. Open **Start Merix.cmd** there. Keep using your existing game folder. You can also replace the launcher files in your existing Merix Online folder while both apps are closed to keep its Windows Start shortcut. Never copy the launcher into BepInEx.
 
 ### First time
 
@@ -21,6 +25,16 @@ Already have the online launcher? Your existing update address still works on th
 - **Apply Merix controls** opens a preview in the launcher. Choose **Keep mine** to leave your keys alone. Edit your keys in CU any time. **Reset to Merix current** reapplies the latest published bindings. **Restore my controls** restores the original settings files and archives later edits. Mod updates leave controls alone.
 - **My setup / Merix folders** lets you open either folder. Switch with CU closed. The Merix copy starts with your own BepInEx files, including local configs. Both setups share one Steam game, saves, game-wide bindings and a download cache. Restore applied controls before switching, then review your selection and auto-update preference.
 - **Copy download link** copies this page. If the shortcut is missing, run **Start Merix.cmd** once from the extracted launcher folder. A Steam-only launch skips automatic updates.
+
+### Extra mods from the original authors
+
+With CU closed, click **Extra mods** to check your active setup. Use **Choose ZIP** to select the original, unextracted file for one mod. Merix verifies that exact download before installing. It protects changed files and skips a duplicate DLL. **Restore last update** undoes the most recent install.
+
+- [Tails Trinkets](https://www.nexusmods.com/scavprototype/mods/1082) uses the 1.0.3 download. Its plugin identifies itself as 1.0.1.
+- [Plushies Unknown](https://www.nexusmods.com/scavprototype/mods/1024) uses the 1.3 download including ICEneco. One copy is enough.
+- **FJ Pets 0.2.0** and **Disposal Protocol 1.2.0** are separate optional mods. Request the original ZIPs from their authors. Disposal Protocol includes destructive strikes. Agree on its use with your host first.
+
+These files come from their authors. This launcher checks against a signed list and imports matching local ZIPs on request. Auto-update covers your selected installed online components only. This extra list targets CU 1.1.0.
 
 ### What you can add
 
