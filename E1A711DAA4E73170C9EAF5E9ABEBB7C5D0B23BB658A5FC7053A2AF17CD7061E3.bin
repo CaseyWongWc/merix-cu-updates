@@ -1,0 +1,21 @@
+{
+  "fullName": "BaseWars 12G Supply Case",
+  "description": "Red field case for up to 96 loose 12-gauge shells. Brass tabs show when shells are inside.",
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "weight": 0.85,
+  "value": 72,
+  "recognition": 10,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "type": "regular",
+  "capacity": 96,
+  "magazineType": [],
+  "ammoTypes": [
+    "12gauge",
+    "nf.12gaugebird",
+    "nf.12gaugeslug"
+  ],
+  "nonEmptySpritePath": "loaded"
+}

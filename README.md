@@ -24,7 +24,7 @@ Already have the online launcher? Your existing update address still works on th
 
 ### What you can add
 
-- **Base Wars 0.2.0** brings seven shotguns, five chainguns and matching ammunition assets. Requires New Firearms 2.0.5 with Gun Minigame. Match your host's files before joining.
+- **Base Wars 0.2.3** fixes shotgun loading and adds detailed artwork for all seven shotguns. The five chainguns keep their original IDs. Use `spawn basewars.shellbox96` for a refillable 96-shell supply case. Requires New Firearms 2.0.5 with Gun Minigame. Match your host's files before joining.
 - **Gun controls** also require CuHotbar 1.1.4. Optional helpers include console macro escapes, CatPatch saved keys, multiplayer saves, skins, clothing sync, NPC cleanup, prosthetics slots and recovery fixes. Use matching prerequisites from the list. More NPCs Expanded support is pinned to 1.4.0.0.
 - **QoL 1.1.9** comes directly from [the author's release](https://github.com/jimmyking9999999/QoL-Unknown/releases/tag/v1.1.9). Install it before choosing Multiplayer saves. Other third-party mods need separate installation.
 
