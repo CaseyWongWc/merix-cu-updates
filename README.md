@@ -1,4 +1,4 @@
-# Merix Online 1.2
+# Merix Online 1.2.1
 
 **[Download the Windows launcher](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip)** · [SHA-256 checksum](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip.sha256)
 
@@ -7,19 +7,20 @@ For **Casualties: Unknown 1.1.0**, Together **5.5.9**, CUCoreLib **1.2.1** and B
 ### First time
 
 1. Save and close CU. Download the small launcher ZIP above, right-click **Extract All** and keep the folder outside Steam. Install [Microsoft PowerShell 7](https://learn.microsoft.com/powershell/scripting/install/install-powershell-on-windows) if prompted.
-2. Double-click **Start Merix.cmd**. Check that the game folder contains **CasualtiesUnknown.exe**. Leave the update source as supplied.
+2. Double-click **Start Merix.cmd**. This sets up a missing Windows Start shortcut. Check that the game folder contains **CasualtiesUnknown.exe**. Leave the update source as supplied.
 3. Tick **Merix main menu** and click **Update**. To keep two editable setups, select **My setup / Merix** and **Create Merix copy**. Switch to Merix before adding more mods.
 4. Pick the extras you want. Scroll for the full list. Click **Update**. A red row tells you which version you need or which local change was preserved.
-5. Tick **Auto-update** if you want selected installed mods updated each time you open Merix. Start the launcher before playing and use **Play on Steam**. Keep the launcher open for in-game requests.
+5. Tick **Auto-update** if you want selected installed mods updated each time you open Merix. Start the launcher before playing and use **Play on Steam**. Opening Merix while CU is running lets you review updates first.
 
-Already have the online launcher? Your existing update address still works on the matching build. Extract 1.2 once into a new folder for dependency checks, the in-game menu and setup switching. No full pack download is needed. The original 1.0.2 / Together 5.5.8 / Core 1.2 build has its own smaller classic list in launcher 1.2.
+Already have the online launcher? Your existing update address still works on the matching build. If Merix Online is already in Windows Start and you use launcher 1.2, update **Merix main menu** only. Otherwise extract launcher 1.2.1 once, keep the folder and run **Start Merix.cmd**. No full pack download is needed. The original 1.0.2 / Together 5.5.8 / Core 1.2 build has its own smaller classic list in launcher 1.2.
 
 ### From the CU title screen
 
-- **Merix Updates → Download updates and quit** checks your selected installed add-ons. Review the verified downloads, then choose **Quit CU and install** or cancel. The launcher waits for a normal exit. Reopen CU after the launcher confirms success.
-- **Apply Merix controls** opens a preview in the launcher. Use Alt+Tab. Edit your keys in CU any time. **Reset to Merix current** reapplies the latest published bindings. **Restore my controls** restores the original settings files and archives later edits. Mod updates leave controls alone.
+- **Merix Updates** opens the updater or brings its window to the front. For controls, setups and downloads choose **Merix options** just below it.
+- **Merix options → Download updates and quit** checks your selected installed add-ons. Review the verified downloads, then choose **Quit CU and install** or cancel. The launcher waits for a normal exit. Reopen CU after the launcher confirms success.
+- **Apply Merix controls** opens a preview in the launcher. Choose **Keep mine** to leave your keys alone. Edit your keys in CU any time. **Reset to Merix current** reapplies the latest published bindings. **Restore my controls** restores the original settings files and archives later edits. Mod updates leave controls alone.
 - **My setup / Merix folders** lets you open either folder. Switch with CU closed. The Merix copy starts with your own BepInEx files, including local configs. Both setups share one Steam game, saves, game-wide bindings and a download cache. Restore applied controls before switching, then review your selection and auto-update preference.
-- **Copy download link** copies this page. If the launcher is closed, open **Start Merix.cmd** within ten minutes. A Steam-only launch skips automatic updates.
+- **Copy download link** copies this page. If the shortcut is missing, run **Start Merix.cmd** once from the extracted launcher folder. A Steam-only launch skips automatic updates.
 
 ### What you can add
 
