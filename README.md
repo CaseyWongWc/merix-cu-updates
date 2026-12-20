@@ -4,6 +4,20 @@
 
 For **Casualties: Unknown 1.1.0**, Together **5.5.9**, CUCoreLib **1.2.1** and BepInEx. Install the matching game and required mods first. Only approved add-ons, an optional controls preset and the launcher are distributed here.
 
+## Quick Check for Windows
+
+If **Launcher.ps1** is blocked, extract the launcher ZIP above and open **Merix Quick Check.html** in Edge or Chrome. Keep Windows security settings unchanged. The browser option checks the signed online list each time you choose a game folder. There is no background service.
+
+1. Close CU. In Steam, right-click Casualties: Unknown → Manage → Browse local files. Choose that folder in Quick Check. The browser may call this “Upload.” Matching happens locally. Only the signed list and selected online files are requested from GitHub.
+2. Pick available rows. **Author files** require a separate original ZIP. Extract it outside Steam and use **Choose files** on that row. **Online** rows come directly from the published list.
+3. Select **Prepare**, save the recovery ZIP privately, then save the patch ZIP. Extract the patch outside Steam. Copy its **BepInEx** folder into CU and merge folders. Recheck the game folder. Keep RECOVERY.txt in case you need to undo changes.
+
+**Prosthetics 1.1.7** · Use the standalone [Nexus 40 download](https://www.nexusmods.com/scavprototype/mods/40?tab=files) first. After copying the patch, recheck for Wear slots 0.1.3. Players using 1.1.6 should keep the earlier helper until they update.
+
+**New Firearms 2.0.5** · Choose the extracted [Nexus 122](https://www.nexusmods.com/scavprototype/mods/122) folder containing both DLLs. Quick Check compares 431 files, including resources, weapon data, magazines and rounds. It preserves the known MP5 and Uzi edits and existing settings. Other unknown edits stop that row for review.
+
+Quick Check is a manual update and repair tool. Use the original desktop launcher for controls, setup switching and automatic updates. For a new game install, get BepInEx, Together and CUCoreLib first. Additional third-party mods may still be needed.
+
 ### Already playing?
 
 If **Extra mods** is missing, extract the small updated launcher ZIP into a separate permanent folder. Open **Start Merix.cmd** there. Keep using your existing game folder. You can also replace the launcher files in your existing Merix Online folder while both apps are closed to keep its Windows Start shortcut. Never copy the launcher into BepInEx.
