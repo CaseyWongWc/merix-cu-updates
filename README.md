@@ -4,6 +4,14 @@
 
 For **Casualties: Unknown 1.1.0**, Together **5.5.9**, CUCoreLib **1.2.1** and BepInEx. Install the matching game and required mods first. Only approved add-ons, an optional controls preset and the launcher are distributed here.
 
+## Load a magazine on an updated server
+
+**Guests can skip the download for this.** Hold a gun with no magazine in your main hand and a matching loaded magazine in your other hand. Type `!loadmag` in ordinary multiplayer chat, with no spaces. Send it once and wait for the ammo count. Other players can see the message.
+
+Tested with the P90 (50) and Base Wars DKA16 (24) on a guest without New Firearms. An empty chamber stays empty. This only inserts a magazine. It does not swap, refill or load tube-fed guns.
+
+**Hosts** with the matching pack can close CU, open Merix Online, select **Gun controls** and click **Update**. Restart CU and host normally. You can keep your existing keys. This feature needs release 2026.12.21.1 or later.
+
 ## Quick Check for Windows
 
 If **Launcher.ps1** is blocked, extract the launcher ZIP above and open **Merix Quick Check.html** in Edge or Chrome. Keep Windows security settings unchanged. The browser option checks the signed online list each time you choose a game folder. There is no background service.
