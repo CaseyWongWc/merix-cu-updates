@@ -1,0 +1,124 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "recognition": 10,
+  "fullName": "JuSM-36 Breakwater",
+  "description": "A porcelain-white carbine with a sea-green sight and a low drum. Switch between single shots and three-round bursts. Takes the 36-round Breakwater drum.",
+  "weight": 1.52,
+  "value": 54,
+  "feedType": "Magazine",
+  "internalCapacity": 1,
+  "ammoTypes": [
+    {
+      "round": "9mmround",
+      "casingSprite": "../nf.glock18/9mmroundCasing",
+      "minigameCasingSprite": "../nf.glock18/uiEject9mmroundCasing",
+      "structureDamage": 90,
+      "animalDamage": 120,
+      "playerDamage": {
+        "traumaAmount": 4,
+        "pain": 60,
+        "adrenaline": 30,
+        "skinDamage": 60,
+        "muscleDamage": 40,
+        "bleedAmount": 30,
+        "wearableDamage": 0.8,
+        "shrapnelChance": 0.7,
+        "fractureChance": 0.2,
+        "internalBleed": 15,
+        "brainDamage": 30,
+        "disfigureChance": 0.6
+      },
+      "knockback": 3,
+      "muzzleRise": 3.3,
+      "verticalSpread": 0.006,
+      "loudness": 2,
+      "conditionLoss": 0.00095
+    },
+    {
+      "round": "nf.9mmhollow",
+      "casingSprite": "../nf.glock18/9mmhollowCasing",
+      "minigameCasingSprite": "../nf.glock18/uiEject9mmroundCasing",
+      "structureDamage": 60,
+      "animalDamage": 150,
+      "playerDamage": {
+        "traumaAmount": 4,
+        "pain": 85,
+        "adrenaline": 42.5,
+        "skinDamage": 70,
+        "muscleDamage": 30,
+        "bleedAmount": 30,
+        "wearableDamage": 1,
+        "shrapnelChance": 1,
+        "dislocationChance": 0.2,
+        "fractureChance": 0.1,
+        "internalBleed": 10,
+        "brainDamage": 20,
+        "disfigureChance": 0.4
+      },
+      "knockback": 3,
+      "muzzleRise": 3.3,
+      "verticalSpread": 0.012,
+      "loudness": 2,
+      "conditionLoss": 0.00095
+    },
+    {
+      "round": "nf.9mmvenomus",
+      "casingSprite": "../nf.glock18/9mmvenomusCasing",
+      "minigameCasingSprite": "../nf.glock18/uiEject9mmroundCasing",
+      "structureDamage": 50,
+      "animalDamage": 150,
+      "playerDamage": {
+        "traumaAmount": 5,
+        "pain": 80,
+        "adrenaline": 40,
+        "skinDamage": 60,
+        "muscleDamage": 20,
+        "bleedAmount": 25,
+        "wearableDamage": 0.8,
+        "venomAmount": 9,
+        "shrapnelChance": 0.8,
+        "infectionChance": 1,
+        "dislocationChance": 0.2,
+        "internalBleed": 10,
+        "brainDamage": 15,
+        "disfigureChance": 0.2
+      },
+      "knockback": 2.5,
+      "muzzleRise": 2.8,
+      "verticalSpread": 0.018,
+      "loudness": 1.8,
+      "conditionLoss": 0.00095
+    }
+  ],
+  "desiredGasTime": 0.1,
+  "spawnUnracked": true,
+  "fireModes": [
+    0,
+    2,
+    4
+  ],
+  "magazineType": [
+    "basewars.jusm36"
+  ],
+  "barrelOffset": 0.12,
+  "normalTexturePath": "normal",
+  "rackedTexturePath": "racked",
+  "shootAudioPath": "../nf.mp5/shoot.ogg",
+  "rackAudioPath": "../nf.mp5/rack.ogg",
+  "unrackAudioPath": "../nf.mp5/unrack.ogg",
+  "bulletsSpritesPath": [
+    "../../Resources/bulletEmpty",
+    "../../Resources/bulletCasing",
+    "../nf.glock18/9mmroundIcon",
+    "../nf.glock18/9mmhollowIcon",
+    "../nf.glock18/9mmvenomusIcon"
+  ],
+  "magazineTexturesPath": {
+    "basewars.jusm36mag36": "mounted"
+  },
+  "ppu": 51
+}
