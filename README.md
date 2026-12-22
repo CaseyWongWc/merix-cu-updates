@@ -4,6 +4,12 @@
 
 For **Casualties: Unknown 1.1.0**, Together **5.5.9**, CUCoreLib **1.2.1** and BepInEx. Install the matching game and required mods first. Only approved add-ons, an optional controls preset and the launcher are distributed here.
 
+## Return to a trusted lobby
+
+Close CU, open Merix Online, select **Gun controls** and click **Update**. Start CU again. This update keeps your controls. You can keep your current launcher.
+
+With automatic arming already enabled for your trusted host, wait for **Host handshake ready** after joining. Finish any reload before leaving. You can return to the main menu and rejoin the same trusted lobby without manually arming again. This does not repeat a reload. Manual disarm and unresolved actions still block automatic recovery.
+
 ## Load a magazine on an updated server
 
 **Guests can skip the download for this.** Hold a gun with no magazine in your main hand and a matching loaded magazine in your other hand. Type `!loadmag` in ordinary multiplayer chat, with no spaces. Send it once and wait for the ammo count. Other players can see the message.
