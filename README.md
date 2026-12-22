@@ -1,8 +1,29 @@
-# Merix Online 1.2.2
+# Merix Online 1.2.3
 
 **[Download the Windows launcher](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip)** · [SHA-256 checksum](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip.sha256)
 
 For **Casualties: Unknown 1.1.0**, Together **5.5.9**, CUCoreLib **1.2.1** and BepInEx. Install the matching game and required mods first. Only approved add-ons, an optional controls preset and the launcher are distributed here.
+
+## Base Wars Snipers (preview)
+
+**Release 2026.12.22.5** adds a separate optional download of four rifles and four matching magazines. Keep the launcher you already have for the download. Launcher **1.2.3** adds a **Sniper commands** button and checks for two old plugins.
+
+1. Save and close CU. Match the host's **New Firearms 2.0.5** and **Gun Minigame** files on both PCs.
+2. Open **Start Merix.cmd → Check for updates**. Tick **Base Wars Snipers (preview)**, then click **Update**. Check again for **Up to date**. You can also use **Merix Quick Check.html** and save the recovery ZIP before installing the patch.
+3. In a test world where you have permission, empty your hands and paste one line in the game console. Load the magazine, chamber a round and check the safety. Back up your save before trying the preview. Keep the pack installed on all PCs while those items are in use.
+
+| Rifle | Magazine | Give both items |
+| --- | ---: | --- |
+| DkSP-17 | 5 | `give @m basewars.dksp17 basewars.dksp17mag5` |
+| BWSR1 | 12 | `give @m basewars.bwsr1 basewars.bwsr1mag12` |
+| Epic Sniper-101 | 16 | `give @m basewars.epicsniper101 basewars.epicsniper101mag16` |
+| Blacklight | 15 | `give @m basewars.blacklight basewars.blacklightmag15` |
+
+These are spawn-only CU adaptations. In a two-PC trial both players fired all four and the ammo counts matched. Damage balance, long sessions, saved items and guests missing the pack still need testing.
+
+### Older installation warning
+
+On Together 5.5.9, close CU and move **CUCustomGiveMP5.dll** and **CUCoreHeal557.dll** out of **BepInEx/plugins** into a backup folder outside the game if present. Keep **CUBuildBridgeMP5.dll**. Check again and restart. If the game warns that NPC protection did not start, close it and share the relevant error lines from **BepInEx/LogOutput.log** privately with your host before joining. Keep the companion files your host supplied together. The launcher never deletes these plugins.
 
 ## NPCs and Disposal Protocol
 

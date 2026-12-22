@@ -1,0 +1,22 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "recognition": 10,
+  "fullName": "BWSR1 × 12",
+  "description": "12 rounds for BWSR1.",
+  "weight": 0.35,
+  "value": 22,
+  "capacity": 12,
+  "type": "regular",
+  "magazineType": [
+    "basewars.bwsr1"
+  ],
+  "ammoTypes": [
+    "556round",
+    "nf.556piercing"
+  ],
+  "nonEmptySpritePath": "loaded"
+}

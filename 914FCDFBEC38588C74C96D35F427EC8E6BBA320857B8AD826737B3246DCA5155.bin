@@ -1,0 +1,22 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "recognition": 10,
+  "fullName": "Epic Sniper-101 × 16",
+  "description": "16 rounds for Epic Sniper-101.",
+  "weight": 0.43,
+  "value": 26,
+  "capacity": 16,
+  "type": "regular",
+  "magazineType": [
+    "basewars.epicsniper101"
+  ],
+  "ammoTypes": [
+    "556round",
+    "nf.556piercing"
+  ],
+  "nonEmptySpritePath": "loaded"
+}
