@@ -1,8 +1,26 @@
-# Merix Online 1.2.1 + Extras
+# Merix Online 1.2.2
 
 **[Download the Windows launcher](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip)** · [SHA-256 checksum](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip.sha256)
 
 For **Casualties: Unknown 1.1.0**, Together **5.5.9**, CUCoreLib **1.2.1** and BepInEx. Install the matching game and required mods first. Only approved add-ons, an optional controls preset and the launcher are distributed here.
+
+## NPCs and Disposal Protocol
+
+**Release 2026.12.22.4** updates NPC sync to **0.1.2** and Together lifecycle fixes to **1.0.3**. Both helpers now check for the full game edition of More NPCs Expanded 1.13.0.1. Earlier NPC installations keep their existing files. The helper update leaves your saved controls alone.
+
+**Already on the two mod versions below?** Save and close CU. Open Merix Online, click **Check for updates**, select **NPC sync** and **Together lifecycle fixes**, then **Update selected**. Your existing online launcher can fetch both helpers. If you play without More NPCs Expanded, skip them.
+
+**Need either author mod?** Download the small launcher ZIP above once. Extract the complete ZIP outside Steam. If you use the in-game shortcut, close the old launcher and replace its files in the same launcher folder. Your game folder stays where it is.
+
+1. Save and close CU. Get the original [More NPCs Expanded 1.13.0.1 full game ZIP](https://www.nexusmods.com/scavprototype/mods/1300?tab=files) and [Disposal Protocol 1.3.0 ZIP](https://www.nexusmods.com/scavprototype/mods/1655?tab=files) for the mods your host uses. Everyone in a Disposal Protocol lobby should match the host's version.
+2. Open **Start Merix.cmd → Extra mods**. Use **Choose ZIP** for each download. Leave the author ZIPs compressed. Merix verifies the files and backs up known versions before replacing them. Existing personal settings stay in place.
+3. Return to the main screen and **Check for updates**. With More NPCs installed, select **NPC sync** and **Together lifecycle fixes**, then **Update selected**. Check again before launching. If another companion needs a matching update or a row is blocked, keep the working set together and ask your host to check the versions.
+
+**Browser option** · Open **Merix Quick Check.html** in Edge or Chrome. Extract each author ZIP into a separate folder first. Choose the CU folder, then **Choose files** for each extracted mod folder. Save the recovery ZIP before copying the patch. Check CU again for the two helpers.
+
+Automatic updates cover selected installed online components. Author archives are imported locally. You can undo the most recent desktop install with **Restore last update**. Each import and helper update is a separate step.
+
+We checked the trader inventory, delayed NPC cleanup and one Piercer K1 call from each side of a two-player session. K2–K5 effects and long sessions still need testing.
 
 ## Base Wars 0.3.1 · Six new weapons
 
@@ -67,7 +85,7 @@ If **Extra mods** is missing, extract the small updated launcher ZIP into a sepa
 4. Pick the extras you want. Scroll for the full list. Click **Update**. A red row tells you which version you need or which local change was preserved.
 5. Tick **Auto-update** if you want selected installed mods updated each time you open Merix. Start the launcher before playing and use **Play on Steam**. Opening Merix while CU is running lets you review updates first.
 
-Already have the online launcher? Your existing update address still works on the matching build. If Merix Online is already in Windows Start and you use launcher 1.2, update **Merix main menu** only. Otherwise extract launcher 1.2.1 once, keep the folder and run **Start Merix.cmd**. No full pack download is needed. The original 1.0.2 / Together 5.5.8 / Core 1.2 build has its own smaller classic list in launcher 1.2.
+Your existing update address still works on the matching build. Use launcher 1.2.2 for the latest **Extra mods** and **Quick Check** lists. No full pack download is needed. The original 1.0.2 / Together 5.5.8 / Core 1.2 build has its own smaller classic list.
 
 ### From the CU title screen
 
@@ -83,14 +101,15 @@ With CU closed, click **Extra mods** to check your active setup. Use **Choose ZI
 
 - [Tails Trinkets](https://www.nexusmods.com/scavprototype/mods/1082) uses the 1.0.3 download. Its plugin identifies itself as 1.0.1.
 - [Plushies Unknown](https://www.nexusmods.com/scavprototype/mods/1024) uses the 1.3 download including ICEneco. One copy is enough.
-- **FJ Pets 0.2.0** and **Disposal Protocol 1.2.0** are separate optional mods. Request the original ZIPs from their authors. Disposal Protocol includes destructive strikes. Agree on its use with your host first.
+- **FJ Pets 0.2.0** is a separate optional mod. Request the ZIP from its author.
+- [More NPCs Expanded and Disposal Protocol](#npcs-and-disposal-protocol) use the versions above. Disposal Protocol includes destructive strikes. Agree on its use with your host first.
 
 These files come from their authors. This launcher checks against a signed list and imports matching local ZIPs on request. Auto-update covers your selected installed online components only. This extra list targets CU 1.1.0.
 
 ### What you can add
 
 - **Base Wars 0.3.1** includes all seven shotguns and the six-weapon **Merix Originals** expansion. The five chainguns keep their original IDs. Use `spawn basewars.shellbox96` for a refillable 96-shell supply case. Requires New Firearms 2.0.5 with Gun Minigame. Match your host's files before joining.
-- **Gun controls** also require CuHotbar 1.1.4. Optional helpers include console macro escapes, CatPatch saved keys, multiplayer saves, skins, clothing sync, NPC cleanup, prosthetics slots and recovery fixes. Use matching prerequisites from the list. More NPCs Expanded support is pinned to 1.4.0.0.
+- **Gun controls** also require CuHotbar 1.1.4. Optional helpers include console macro escapes, CatPatch saved keys, multiplayer saves, skins, clothing sync, NPC cleanup, prosthetics slots and recovery fixes. Use matching prerequisites from the list.
 - **QoL 1.1.9** comes directly from [the author's release](https://github.com/jimmyking9999999/QoL-Unknown/releases/tag/v1.1.9). Install it before choosing Multiplayer saves. Other third-party mods need separate installation.
 
 ### Recovery
