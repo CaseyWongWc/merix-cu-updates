@@ -6,6 +6,10 @@ For **Casualties: Unknown 1.1.0**, Together **5.5.9**, CUCoreLib **1.2.1** and B
 
 ## Base Wars 0.3.1 · Six new weapons
 
+### Merix Originals
+
+Skipper, Firefly, Breakwater, Switchback, Kestrel and Nightglass are fictional designs created for this CU expansion. They appear under the Base Wars launcher entry for compatibility with existing saves and commands. They were designed independently of the Roblox Base Wars roster.
+
 Close CU, open **Merix Online**, choose **Base Wars** and click **Update**. If you already have Base Wars 0.2.3, the update adds just 42 small files. If you installed 0.3.0, only 30 images and six item descriptions change. Keep your current launcher. New players need New Firearms 2.0.5 and Gun Minigame first. Use the same versions as your host.
 
 Skipper, Nightglass and Firefly now have dark metal finishes. Breakwater, Kestrel and Switchback use industrial white. Small matching color marks help identify the magazines. The artwork update keeps the same stats and item IDs.
@@ -85,7 +89,7 @@ These files come from their authors. This launcher checks against a signed list 
 
 ### What you can add
 
-- **Base Wars 0.3.1** includes all seven shotguns and the new six-weapon set. The five chainguns keep their original IDs. Use `spawn basewars.shellbox96` for a refillable 96-shell supply case. Requires New Firearms 2.0.5 with Gun Minigame. Match your host's files before joining.
+- **Base Wars 0.3.1** includes all seven shotguns and the six-weapon **Merix Originals** expansion. The five chainguns keep their original IDs. Use `spawn basewars.shellbox96` for a refillable 96-shell supply case. Requires New Firearms 2.0.5 with Gun Minigame. Match your host's files before joining.
 - **Gun controls** also require CuHotbar 1.1.4. Optional helpers include console macro escapes, CatPatch saved keys, multiplayer saves, skins, clothing sync, NPC cleanup, prosthetics slots and recovery fixes. Use matching prerequisites from the list. More NPCs Expanded support is pinned to 1.4.0.0.
 - **QoL 1.1.9** comes directly from [the author's release](https://github.com/jimmyking9999999/QoL-Unknown/releases/tag/v1.1.9). Install it before choosing Multiplayer saves. Other third-party mods need separate installation.
 
