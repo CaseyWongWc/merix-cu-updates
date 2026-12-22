@@ -1,0 +1,23 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "recognition": 10,
+  "fullName": "DkSM-24 Skipper × 24",
+  "description": "24 rounds for the DkSM-24 Skipper.",
+  "weight": 0.33,
+  "value": 17,
+  "capacity": 24,
+  "type": "regular",
+  "magazineType": [
+    "basewars.dksm24"
+  ],
+  "ammoTypes": [
+    "9mmround",
+    "nf.9mmhollow",
+    "nf.9mmvenomus"
+  ],
+  "nonEmptySpritePath": "loaded"
+}

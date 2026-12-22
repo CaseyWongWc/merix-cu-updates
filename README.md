@@ -4,6 +4,23 @@
 
 For **Casualties: Unknown 1.1.0**, Together **5.5.9**, CUCoreLib **1.2.1** and BepInEx. Install the matching game and required mods first. Only approved add-ons, an optional controls preset and the launcher are distributed here.
 
+## Base Wars 0.3.0 · Six new weapons
+
+Close CU, open **Merix Online**, choose **Base Wars** and click **Update**. If you already have Base Wars 0.2.3, the update adds just 42 small files. Keep your current launcher. New players need New Firearms 2.0.5 and Gun Minigame first. Use the same versions as your host.
+
+These original weapons are spawn-only. Each one takes its own magazine. In a world where you have permission to give items, paste one line in the game console. Use the normal gun controls to insert the magazine, chamber a round and take the weapon off safe.
+
+| Weapon | Capacity | Modes | Console command |
+| --- | ---: | --- | --- |
+| Skipper | 24 | Single / auto | `give @m basewars.dksm24 basewars.dksm24mag24` |
+| Firefly | 30 | Single / auto | `give @m basewars.jusm30 basewars.jusm30mag30` |
+| Breakwater | 36 | Single / three-round burst | `give @m basewars.jusm36 basewars.jusm36mag36` |
+| Kestrel | 12 | Single | `give @m basewars.jusr12 basewars.jusr12mag12` |
+| Nightglass | 7 | Single | `give @m basewars.dksr7 basewars.dksr7mag7` |
+| Switchback | 20 | Single / auto | `give @m basewars.dkc20 basewars.dkc20mag20` |
+
+The earlier shotguns, chainguns and supply case keep their IDs. The optics are cosmetic. Keep a backup before changing your setup.
+
 ## Return to a trusted lobby
 
 Close CU, open Merix Online, select **Gun controls** and click **Update**. Start CU again. This update keeps your controls. You can keep your current launcher.
@@ -66,7 +83,7 @@ These files come from their authors. This launcher checks against a signed list 
 
 ### What you can add
 
-- **Base Wars 0.2.3** fixes shotgun loading and adds detailed artwork for all seven shotguns. The five chainguns keep their original IDs. Use `spawn basewars.shellbox96` for a refillable 96-shell supply case. Requires New Firearms 2.0.5 with Gun Minigame. Match your host's files before joining.
+- **Base Wars 0.3.0** includes all seven shotguns and the new six-weapon set. The five chainguns keep their original IDs. Use `spawn basewars.shellbox96` for a refillable 96-shell supply case. Requires New Firearms 2.0.5 with Gun Minigame. Match your host's files before joining.
 - **Gun controls** also require CuHotbar 1.1.4. Optional helpers include console macro escapes, CatPatch saved keys, multiplayer saves, skins, clothing sync, NPC cleanup, prosthetics slots and recovery fixes. Use matching prerequisites from the list. More NPCs Expanded support is pinned to 1.4.0.0.
 - **QoL 1.1.9** comes directly from [the author's release](https://github.com/jimmyking9999999/QoL-Unknown/releases/tag/v1.1.9). Install it before choosing Multiplayer saves. Other third-party mods need separate installation.
 
