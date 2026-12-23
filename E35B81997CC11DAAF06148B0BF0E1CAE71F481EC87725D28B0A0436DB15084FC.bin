@@ -1,0 +1,96 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "fullName": "Pigeon",
+  "description": "Striped hybrid. Load the six-round box with birdshot for a spread or slugs for a precise shot.",
+  "weight": 2.48,
+  "value": 99,
+  "recognition": 11,
+  "feedType": "Magazine",
+  "internalCapacity": 1,
+  "ammoTypes": [
+    {
+      "round": "nf.12gaugebird",
+      "casingSprite": "../nf.sawedoff/12gaugebirdCasing",
+      "minigameCasingSprite": "../nf.sawedoff/uiEject12gaugebirdCasing",
+      "structureDamage": 22.281,
+      "animalDamage": 42,
+      "playerDamage": {
+        "traumaAmount": 1.575,
+        "pain": 14.7,
+        "adrenaline": 7.35,
+        "skinDamage": 8.4,
+        "muscleDamage": 16.8,
+        "bleedAmount": 4.2,
+        "wearableDamage": 0.105,
+        "shrapnelChance": 0.1,
+        "dislocationChance": 0.04,
+        "fractureChance": 0.07,
+        "internalBleed": 5.04,
+        "brainDamage": 7.35,
+        "disfigureChance": 0.1
+      },
+      "knockback": 8,
+      "muzzleRise": 7,
+      "pellets": 16,
+      "verticalSpread": 0.113,
+      "loudness": 5,
+      "conditionLoss": 0.0028
+    },
+    {
+      "round": "nf.12gaugeslug",
+      "casingSprite": "../nf.sawedoff/12gaugeslugCasing",
+      "minigameCasingSprite": "../nf.sawedoff/uiEject12gaugeslugCasing",
+      "structureDamage": 590,
+      "animalDamage": 590,
+      "playerDamage": {
+        "traumaAmount": 19.44,
+        "pain": 194.4,
+        "adrenaline": 97.2,
+        "skinDamage": 129.6,
+        "muscleDamage": 259.2,
+        "bleedAmount": 64.8,
+        "wearableDamage": 1.944,
+        "shrapnelChance": 1,
+        "fractureChance": 1,
+        "internalBleed": 43.2,
+        "brainDamage": 86.4,
+        "disfigureChance": 3
+      },
+      "knockback": 8,
+      "muzzleRise": 8,
+      "pellets": 1,
+      "verticalSpread": 0.0013,
+      "loudness": 5,
+      "conditionLoss": 0.0028
+    }
+  ],
+  "desiredGasTime": 0.4,
+  "spawnUnracked": true,
+  "fireModes": [
+    0,
+    2
+  ],
+  "magazineType": [
+    "basewars.pigeon"
+  ],
+  "barrelOffset": 0.12,
+  "normalTexturePath": "normal",
+  "rackedTexturePath": "racked",
+  "shootAudioPath": "../nf.semiautoshotgun/shoot.ogg",
+  "rackAudioPath": "../nf.mp5/rack.ogg",
+  "unrackAudioPath": "../nf.mp5/unrack.ogg",
+  "bulletsSpritesPath": [
+    "../../Resources/bulletEmpty",
+    "../../Resources/bulletCasing",
+    "../nf.sawedoff/12gaugebirdIcon",
+    "../nf.sawedoff/12gaugeslugIcon"
+  ],
+  "magazineTexturesPath": {
+    "basewars.pigeonmag6": "mounted"
+  },
+  "ppu": 51
+}

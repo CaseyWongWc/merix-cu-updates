@@ -1,25 +1,29 @@
-# Merix Online 1.2.3
+# Merix Online 1.2.4
 
 **[Download the Windows launcher](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip)** · [SHA-256 checksum](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip.sha256)
 
 For **Casualties: Unknown 1.1.0**, Together **5.5.9**, CUCoreLib **1.2.1** and BepInEx. Install the matching game and required mods first. Only approved add-ons, an optional controls preset and the launcher are distributed here.
 
-## Base Wars Snipers (preview)
+## Weapon packs · 2026.12.22.6
 
-**Release 2026.12.22.5** adds a separate optional download of four rifles and four matching magazines. Keep the launcher you already have for the download. Launcher **1.2.3** adds a **Sniper commands** button and checks for two old plugins.
+**Base Wars Snipers** adds FX-Leviathan and Pigeon to the four preview rifles. DkSP-17, BWSR1, Epic Sniper-101 and Blacklight hit harder. **Merix Originals** has its own checkbox and keeps the six original designs compatible with existing commands.
 
-1. Save and close CU. Match the host's **New Firearms 2.0.5** and **Gun Minigame** files on both PCs.
-2. Open **Start Merix.cmd → Check for updates**. Tick **Base Wars Snipers (preview)**, then click **Update**. Check again for **Up to date**. You can also use **Merix Quick Check.html** and save the recovery ZIP before installing the patch.
-3. In a test world where you have permission, empty your hands and paste one line in the game console. Load the magazine, chamber a round and check the safety. Back up your save before trying the preview. Keep the pack installed on all PCs while those items are in use.
+1. Save and close CU. Use New Firearms 2.0.5 and Gun Minigame on both PCs.
+2. Run **Start Merix.cmd → Check for updates**. Choose **Base Wars Snipers** and **Merix Originals**, then **Update**. Select **Base Wars** separately for the earlier shotguns and heavy weapons. Check again for **Up to date**.
+3. Your existing launcher can install the packs. Version 1.2.4 adds **Weapon commands** with a tab for each pack. In a world where you have permission, empty your hands, paste one line, load the magazine and chamber a round.
 
-| Rifle | Magazine | Give both items |
+### Base Wars Snipers
+
+| Weapon | Rounds | Give both items |
 | --- | ---: | --- |
 | DkSP-17 | 5 | `give @m basewars.dksp17 basewars.dksp17mag5` |
 | BWSR1 | 12 | `give @m basewars.bwsr1 basewars.bwsr1mag12` |
 | Epic Sniper-101 | 16 | `give @m basewars.epicsniper101 basewars.epicsniper101mag16` |
 | Blacklight | 15 | `give @m basewars.blacklight basewars.blacklightmag15` |
+| FX-Leviathan | 4 | `give @m basewars.fxleviathan basewars.fxleviathanmag4` |
+| Pigeon | 6 | `give @m basewars.pigeon basewars.pigeonmag6` |
 
-These are spawn-only CU adaptations. In a two-PC trial both players fired all four and the ammo counts matched. Damage balance, long sessions, saved items and guests missing the pack still need testing.
+These are spawn-only CU adaptations. Pigeon accepts birdshot and slugs in one six-round box. FX-Leviathan models a heavy shot with a long recovery. The Roblox charge, vehicle and splash effects are outside this version. Use matching files and back up saves before trying new items.
 
 ### Older installation warning
 
@@ -43,13 +47,9 @@ Automatic updates cover selected installed online components. Author archives ar
 
 We checked the trader inventory, delayed NPC cleanup and one Piercer K1 call from each side of a two-player session. K2–K5 effects and long sessions still need testing.
 
-## Base Wars 0.3.1 · Six new weapons
+## Merix Originals
 
-### Merix Originals
-
-Skipper, Firefly, Breakwater, Switchback, Kestrel and Nightglass are fictional designs created for this CU expansion. They appear under the Base Wars launcher entry for compatibility with existing saves and commands. They were designed independently of the Roblox Base Wars roster.
-
-Close CU, open **Merix Online**, choose **Base Wars** and click **Update**. If you already have Base Wars 0.2.3, the update adds just 42 small files. If you installed 0.3.0, only 30 images and six item descriptions change. Keep your current launcher. New players need New Firearms 2.0.5 and Gun Minigame first. Use the same versions as your host.
+These six fictional weapons now have their own pack. Tick **Merix Originals** on your first check to refresh item names and magazines. The existing `basewars.` prefix stays in the console IDs for compatibility. The names in CU identify the collection.
 
 Skipper, Nightglass and Firefly now have dark metal finishes. Breakwater, Kestrel and Switchback use industrial white. Small matching color marks help identify the magazines. The artwork update keeps the same stats and item IDs.
 
@@ -129,7 +129,7 @@ These files come from their authors. This launcher checks against a signed list 
 
 ### What you can add
 
-- **Base Wars 0.3.1** includes all seven shotguns and the six-weapon **Merix Originals** expansion. The five chainguns keep their original IDs. Use `spawn basewars.shellbox96` for a refillable 96-shell supply case. Requires New Firearms 2.0.5 with Gun Minigame. Match your host's files before joining.
+- **Base Wars** includes the seven shotguns and five heavy weapons. The five chainguns keep their original IDs. Use `spawn basewars.shellbox96` for a refillable 96-shell supply case. Requires New Firearms 2.0.5 with Gun Minigame. Match your host's files before joining.
 - **Gun controls** also require CuHotbar 1.1.4. Optional helpers include console macro escapes, CatPatch saved keys, multiplayer saves, skins, clothing sync, NPC cleanup, prosthetics slots and recovery fixes. Use matching prerequisites from the list.
 - **QoL 1.1.9** comes directly from [the author's release](https://github.com/jimmyking9999999/QoL-Unknown/releases/tag/v1.1.9). Install it before choosing Multiplayer saves. Other third-party mods need separate installation.
 

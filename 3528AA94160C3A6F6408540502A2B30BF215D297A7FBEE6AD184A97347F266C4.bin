@@ -1,0 +1,22 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "fullName": "Pigeon × 6",
+  "description": "Six shells for Pigeon. Takes birdshot and slugs.",
+  "weight": 0.24,
+  "value": 15,
+  "recognition": 10,
+  "capacity": 6,
+  "type": "regular",
+  "magazineType": [
+    "basewars.pigeon"
+  ],
+  "ammoTypes": [
+    "nf.12gaugebird",
+    "nf.12gaugeslug"
+  ],
+  "nonEmptySpritePath": "loaded"
+}

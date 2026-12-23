@@ -1,0 +1,92 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "recognition": 10,
+  "fullName": "FX-Leviathan",
+  "description": "Red-eye heavy rifle. Four shots in the stock. Allow a long pause between shots.",
+  "weight": 3.85,
+  "value": 135,
+  "feedType": "Magazine",
+  "internalCapacity": 1,
+  "ammoTypes": [
+    {
+      "round": "556round",
+      "structureDamage": 1100,
+      "animalDamage": 1170,
+      "playerDamage": {
+        "traumaAmount": 15.95,
+        "pain": 174,
+        "adrenaline": 87,
+        "skinDamage": 116,
+        "muscleDamage": 217.5,
+        "bleedAmount": 65.25,
+        "wearableDamage": 1.885,
+        "shrapnelChance": 0.9,
+        "fractureChance": 0.7,
+        "internalBleed": 36.25,
+        "brainDamage": 72.5,
+        "disfigureChance": 2
+      },
+      "knockback": 10,
+      "muzzleRise": 12,
+      "verticalSpread": 0.0017,
+      "loudness": 6,
+      "conditionLoss": 0.004,
+      "casingSprite": "../makeshiftrifle/556roundCasing",
+      "minigameCasingSprite": "../makeshiftrifle/uiEject556roundCasing"
+    },
+    {
+      "round": "nf.556piercing",
+      "casingSprite": "../makeshiftrifle/556piercingCasing",
+      "minigameCasingSprite": "../makeshiftrifle/uiEject556piercingCasing",
+      "structureDamage": 1350,
+      "animalDamage": 936,
+      "playerDamage": {
+        "traumaAmount": 15.95,
+        "pain": 217.5,
+        "adrenaline": 108.75,
+        "skinDamage": 87,
+        "muscleDamage": 261,
+        "bleedAmount": 58,
+        "wearableDamage": 2.03,
+        "shrapnelChance": 0.7,
+        "fractureChance": 0.6,
+        "internalBleed": 36.25,
+        "brainDamage": 72.5,
+        "disfigureChance": 2
+      },
+      "knockback": 10,
+      "muzzleRise": 12,
+      "verticalSpread": 0.0017,
+      "loudness": 6,
+      "conditionLoss": 0.004
+    }
+  ],
+  "desiredGasTime": 1.15,
+  "spawnUnracked": true,
+  "fireModes": [
+    0,
+    2
+  ],
+  "magazineType": [
+    "basewars.fxleviathan"
+  ],
+  "barrelOffset": 0.12,
+  "normalTexturePath": "normal",
+  "rackedTexturePath": "racked",
+  "rackAudioPath": "../nf.mp5/rack.ogg",
+  "unrackAudioPath": "../nf.mp5/unrack.ogg",
+  "bulletsSpritesPath": [
+    "../../Resources/bulletEmpty",
+    "../../Resources/bulletCasing",
+    "../makeshiftrifle/556roundIcon",
+    "../makeshiftrifle/556piercingIcon"
+  ],
+  "magazineTexturesPath": {
+    "basewars.fxleviathanmag4": "mounted"
+  },
+  "ppu": 51
+}

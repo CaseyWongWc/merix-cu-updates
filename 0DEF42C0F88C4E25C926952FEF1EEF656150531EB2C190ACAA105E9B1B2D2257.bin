@@ -1,0 +1,93 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "recognition": 10,
+  "fullName": "Epic Sniper-101",
+  "description": "Dark angular frame with a bronze collar and open stock. Uses the slanted Epic Sniper-101 box.",
+  "weight": 2.76,
+  "value": 102,
+  "feedType": "Magazine",
+  "internalCapacity": 1,
+  "ammoTypes": [
+    {
+      "round": "556round",
+      "structureDamage": 220.875,
+      "animalDamage": 265,
+      "playerDamage": {
+        "traumaAmount": 7.3986,
+        "pain": 80.712,
+        "adrenaline": 40.356,
+        "skinDamage": 53.808,
+        "muscleDamage": 100.89,
+        "bleedAmount": 30.267,
+        "wearableDamage": 0.8744,
+        "shrapnelChance": 0.513,
+        "fractureChance": 0.399,
+        "internalBleed": 16.815,
+        "brainDamage": 33.63,
+        "disfigureChance": 1.14
+      },
+      "knockback": 3.42,
+      "muzzleRise": 4.3,
+      "verticalSpread": 0.0008,
+      "loudness": 6,
+      "conditionLoss": 0.0022,
+      "casingSprite": "../makeshiftrifle/556roundCasing",
+      "minigameCasingSprite": "../makeshiftrifle/uiEject556roundCasing"
+    },
+    {
+      "round": "nf.556piercing",
+      "casingSprite": "../makeshiftrifle/556piercingCasing",
+      "minigameCasingSprite": "../makeshiftrifle/uiEject556piercingCasing",
+      "structureDamage": 265.05,
+      "animalDamage": 212,
+      "playerDamage": {
+        "traumaAmount": 7.3986,
+        "pain": 100.89,
+        "adrenaline": 50.445,
+        "skinDamage": 40.356,
+        "muscleDamage": 121.068,
+        "bleedAmount": 26.904,
+        "wearableDamage": 0.9416,
+        "shrapnelChance": 0.399,
+        "fractureChance": 0.342,
+        "internalBleed": 16.815,
+        "brainDamage": 33.63,
+        "disfigureChance": 1.14
+      },
+      "knockback": 3.42,
+      "muzzleRise": 4.3,
+      "verticalSpread": 0.0008,
+      "loudness": 6,
+      "conditionLoss": 0.0022
+    }
+  ],
+  "desiredGasTime": 0.125,
+  "spawnUnracked": true,
+  "fireModes": [
+    0,
+    2,
+    3
+  ],
+  "magazineType": [
+    "basewars.epicsniper101"
+  ],
+  "barrelOffset": 0.12,
+  "normalTexturePath": "normal",
+  "rackedTexturePath": "racked",
+  "rackAudioPath": "../nf.mp5/rack.ogg",
+  "unrackAudioPath": "../nf.mp5/unrack.ogg",
+  "bulletsSpritesPath": [
+    "../../Resources/bulletEmpty",
+    "../../Resources/bulletCasing",
+    "../makeshiftrifle/556roundIcon",
+    "../makeshiftrifle/556piercingIcon"
+  ],
+  "magazineTexturesPath": {
+    "basewars.epicsniper101mag16": "mounted"
+  },
+  "ppu": 51
+}

@@ -1,0 +1,23 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "recognition": 10,
+  "fullName": "Breakwater × 36 | Merix Originals",
+  "description": "36 rounds for Breakwater from Merix Originals.",
+  "weight": 0.55,
+  "value": 24,
+  "capacity": 36,
+  "type": "regular",
+  "magazineType": [
+    "basewars.jusm36"
+  ],
+  "ammoTypes": [
+    "9mmround",
+    "nf.9mmhollow",
+    "nf.9mmvenomus"
+  ],
+  "nonEmptySpritePath": "loaded"
+}
