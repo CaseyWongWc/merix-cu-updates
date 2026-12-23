@@ -1,8 +1,17 @@
-# Merix Online 1.2.4
+# Merix Online 1.3.0
 
 **[Download the Windows launcher](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip)** · [SHA-256 checksum](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip.sha256)
 
-For **Casualties: Unknown 1.1.0**, Together **5.5.9**, CUCoreLib **1.2.1** and BepInEx. Install the matching game and required mods first. Only approved add-ons, an optional controls preset and the launcher are distributed here.
+For **Casualties: Unknown 1.1.0**, Together **5.5.11**, CUCoreLib **1.2.1** and BepInEx. Install the matching game and required mods first. Only approved add-ons, an optional controls preset and the launcher are distributed here.
+
+## Upgrade from Together 5.5.9
+
+1. Save and close CU. Back up your saves and extract **[Merix Online 1.3.0](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip)** to a new folder outside Steam.
+2. If you already use these mods, leave their original ZIPs in Downloads. Use [More NPCs Expanded 1.13.1.1 full](https://www.nexusmods.com/scavprototype/mods/1300?tab=files&file_id=4928), [Inventory Terminal 0.7.1](https://www.nexusmods.com/scavprototype/mods/1096?tab=files&file_id=4948) and [Custom Player Speech 1.6](https://www.nexusmods.com/scavprototype/mods/1087?tab=files).
+3. Open **Start Merix.cmd**, check the game folder and choose **Upgrade Together**. It uses the [official 5.5.11 release](https://github.com/creaturefeaturelarry/casualties-together/releases/tag/v5.5.11) for the standard Merix layout. Review the list and confirm. Missing ZIPs, unrecognized edits and mismatched companions stop the switch. Keep your current setup intact and ask the host for the matching set if it stops.
+4. Choose **Check for updates**, then **Update selected** for any other mods you want. Try a fresh world first. **Restore last update** undoes the latest operation while the game is closed.
+
+Already on 5.5.11 with the matching bundled Core 1.2.1? Check for updates as usual. If your game mentions incomplete protection, close it and check the whole set before playing. For first-time installs use the instructions below.
 
 ## Weapon packs · 2026.12.22.6
 
@@ -10,7 +19,7 @@ For **Casualties: Unknown 1.1.0**, Together **5.5.9**, CUCoreLib **1.2.1** and B
 
 1. Save and close CU. Use New Firearms 2.0.5 and Gun Minigame on both PCs.
 2. Run **Start Merix.cmd → Check for updates**. Choose **Base Wars Snipers** and **Merix Originals**, then **Update**. Select **Base Wars** separately for the earlier shotguns and heavy weapons. Check again for **Up to date**.
-3. Your existing launcher can install the packs. Version 1.2.4 adds **Weapon commands** with a tab for each pack. In a world where you have permission, empty your hands, paste one line, load the magazine and chamber a round.
+3. Your existing launcher can install the packs. Version 1.3.0 includes **Weapon commands** with a tab for each pack. In a world where you have permission, empty your hands, paste one line, load the magazine and chamber a round.
 
 ### Base Wars Snipers
 
@@ -27,25 +36,13 @@ These are spawn-only CU adaptations. Pigeon accepts birdshot and slugs in one si
 
 ### Older installation warning
 
-On Together 5.5.9, close CU and move **CUCustomGiveMP5.dll** and **CUCoreHeal557.dll** out of **BepInEx/plugins** into a backup folder outside the game if present. Keep **CUBuildBridgeMP5.dll**. Check again and restart. If the game warns that NPC protection did not start, close it and share the relevant error lines from **BepInEx/LogOutput.log** privately with your host before joining. Keep the companion files your host supplied together. The launcher never deletes these plugins.
+On Together 5.5.11, close CU and move **CUCustomGiveMP5.dll** and **CUCoreHeal557.dll** out of **BepInEx/plugins** into a backup folder outside the game if present. Keep **CUBuildBridgeMP5.dll**. Check again and restart. If the game warns that NPC protection did not start, close it and share the relevant error lines from **BepInEx/LogOutput.log** privately with your host before joining. Keep the companion files your host supplied together. The launcher never deletes these plugins.
 
 ## NPCs and Disposal Protocol
 
-**Release 2026.12.22.4** updates NPC sync to **0.1.2** and Together lifecycle fixes to **1.0.3**. Both helpers now check for the full game edition of More NPCs Expanded 1.13.0.1. Earlier NPC installations keep their existing files. The helper update leaves your saved controls alone.
+NPC sync 0.1.3 and Together lifecycle fixes 1.0.5 match More NPCs Expanded 1.13.1.1 full. Use the upgrade above for an existing setup. On a fresh setup install Inventory Terminal 0.7.1, Not Enough Items 0.4.0 and Custom Structures 1.4.1 first. Add the original NPC archive in **Extra mods**, run **Upgrade Together** to check the set, then update both NPC helpers before starting CU.
 
-**Already on the two mod versions below?** Save and close CU. Open Merix Online, click **Check for updates**, select **NPC sync** and **Together lifecycle fixes**, then **Update selected**. Your existing online launcher can fetch both helpers. If you play without More NPCs Expanded, skip them.
-
-**Need either author mod?** Download the small launcher ZIP above once. Extract the complete ZIP outside Steam. If you use the in-game shortcut, close the old launcher and replace its files in the same launcher folder. Your game folder stays where it is.
-
-1. Save and close CU. Get the original [More NPCs Expanded 1.13.0.1 full game ZIP](https://www.nexusmods.com/scavprototype/mods/1300?tab=files) and [Disposal Protocol 1.3.0 ZIP](https://www.nexusmods.com/scavprototype/mods/1655?tab=files) for the mods your host uses. Everyone in a Disposal Protocol lobby should match the host's version.
-2. Open **Start Merix.cmd → Extra mods**. Use **Choose ZIP** for each download. Leave the author ZIPs compressed. Merix verifies the files and backs up known versions before replacing them. Existing personal settings stay in place.
-3. Return to the main screen and **Check for updates**. With More NPCs installed, select **NPC sync** and **Together lifecycle fixes**, then **Update selected**. Check again before launching. If another companion needs a matching update or a row is blocked, keep the working set together and ask your host to check the versions.
-
-**Browser option** · Open **Merix Quick Check.html** in Edge or Chrome. Extract each author ZIP into a separate folder first. Choose the CU folder, then **Choose files** for each extracted mod folder. Save the recovery ZIP before copying the patch. Check CU again for the two helpers.
-
-Automatic updates cover selected installed online components. Author archives are imported locally. You can undo the most recent desktop install with **Restore last update**. Each import and helper update is a separate step.
-
-We checked the trader inventory, delayed NPC cleanup and one Piercer K1 call from each side of a two-player session. K2–K5 effects and long sessions still need testing.
+[Disposal Protocol 1.3.0](https://www.nexusmods.com/scavprototype/mods/1655?tab=files) stays optional. Match your host. Use **Extra mods** with the original ZIP.
 
 ## Merix Originals
 
