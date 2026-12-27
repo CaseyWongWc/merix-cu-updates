@@ -12,6 +12,14 @@ Nine SMGs and four marksman rifles are available as two optional packs. Each wea
 2. Keep your existing Merix Online 1.3.0 launcher. Open **Start Merix.cmd → Check for updates**. Select **Base Wars SMGs** or **Base Wars Marksman**, or both. Leave unrelated updates unchecked.
 3. Click **Update selected**. Check again for **Up to date** before starting CU. If a pack says **Needs**, check the required mods first. You do not need to change your NPC setup for these packs.
 
+**Seeing a 503 or a stalled download?** You can install both weapon packs from one [public update ZIP](https://codeload.github.com/CaseyWongWc/merix-cu-updates/zip/refs/heads/main). This also works through **Code → Download ZIP** on this page.
+
+1. Extract the ZIP outside Steam. Keep CU closed and leave the game folder setting alone.
+2. In Merix Online 1.3.0, click **Browse** beside **Update source**. Choose the extracted **merix-cu-updates-main** folder containing `index.json`. Run **Check for updates**, tick the two packs, then **Update selected**.
+3. Check again for **Up to date**. Reopen the launcher to return to the online source. If you use automatic updates, check that option again.
+
+The ZIP contains updater files. Do not copy it into your game. A new player can extract the **Merix-Update.zip** inside it to a separate folder for the launcher. The same mod requirements still apply.
+
 Use the commands below in a world where you have permission. Empty your hands first. With Merix Firearms Controls, press **N** to select a magazine, use your **Reload** key, then press **Z** to chamber a round if the chamber is empty. If Together uses **F** for Push or Throw Friend, choose a free Reload key in **F3**.
 
 ### Base Wars SMGs (9 weapons)
