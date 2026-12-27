@@ -4,6 +4,39 @@
 
 For **Casualties: Unknown 1.1.0**, Together **5.5.11**, CUCoreLib **1.2.1** and BepInEx. Install the matching game and required mods first. Only approved add-ons, an optional controls preset and the launcher are distributed here.
 
+## Base Wars SMGs and Marksman · 2026.12.26.1
+
+Nine SMGs and four marksman rifles are available as two optional packs. Each weapon comes with a matching magazine. Host and guests should install the same packs.
+
+1. Save and close CU. You need New Firearms 2.0.5 with its stock files and the matching Gun Minigame.
+2. Keep your existing Merix Online 1.3.0 launcher. Open **Start Merix.cmd → Check for updates**. Select **Base Wars SMGs** or **Base Wars Marksman**, or both. Leave unrelated updates unchecked.
+3. Click **Update selected**. Check again for **Up to date** before starting CU. If a pack says **Needs**, check the required mods first. You do not need to change your NPC setup for these packs.
+
+Use the commands below in a world where you have permission. Empty your hands first. With Merix Firearms Controls, press **N** to select a magazine, use your **Reload** key, then press **Z** to chamber a round if the chamber is empty. If Together uses **F** for Push or Throw Friend, choose a free Reload key in **F3**.
+
+### Base Wars SMGs (9 weapons)
+
+| Weapon | Rounds | Give both items |
+| --- | ---: | --- |
+| DkSMG-23 | 45 | `give @m basewars.dksmg23 basewars.dksmg23mag45` |
+| DkSMG-24 | 45 | `give @m basewars.dksmg24 basewars.dksmg24mag45` |
+| JU-LK1 | 25 | `give @m basewars.julk1 basewars.julk1mag25` |
+| BW PDW-16 | 30 | `give @m basewars.bwpdw16 basewars.bwpdw16mag30` |
+| BW SMG-X | 50 | `give @m basewars.bwsmgx basewars.bwsmgxmag50` |
+| DK Easter-23 | 30 | `give @m basewars.dkeaster23 basewars.dkeaster23mag30` |
+| ARC VMPR-23 | 37 | `give @m basewars.arcvmpr23 basewars.arcvmpr23mag37` |
+| Reaper-X | 100 | `give @m basewars.reaperx basewars.reaperxmag100` |
+| The 14th Defender | 42 | `give @m basewars.defender14 basewars.defender14mag42` |
+
+### Base Wars Marksman (4 rifles)
+
+| Weapon | Rounds | Give both items |
+| --- | ---: | --- |
+| BW DMR-11 | 20 | `give @m basewars.bwdmr11 basewars.bwdmr11mag20` |
+| BW DMR-X | 12 | `give @m basewars.bwdmrx basewars.bwdmrxmag12` |
+| DkMR-21 | 12 | `give @m basewars.dkmr21 basewars.dkmr21mag12` |
+| BW Rifle-487 | 30 | `give @m basewars.bwrifle487 basewars.bwrifle487mag30` |
+
 ## Upgrade from Together 5.5.9
 
 1. Save and close CU. Back up your saves and extract **[Merix Online 1.3.0](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip)** to a new folder outside Steam.

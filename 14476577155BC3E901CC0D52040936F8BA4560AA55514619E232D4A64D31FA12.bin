@@ -1,0 +1,93 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "recognition": 10,
+  "fullName": "BW DMR-11",
+  "description": "Blue steel with a rear 20-round box. Select semi or auto. The underbarrel housing is cosmetic.",
+  "weight": 2.88,
+  "value": 96,
+  "feedType": "Magazine",
+  "internalCapacity": 1,
+  "ammoTypes": [
+    {
+      "round": "556round",
+      "structureDamage": 135,
+      "animalDamage": 135,
+      "playerDamage": {
+        "traumaAmount": 5.94,
+        "pain": 64.8,
+        "adrenaline": 32.4,
+        "skinDamage": 43.2,
+        "muscleDamage": 81,
+        "bleedAmount": 24.3,
+        "wearableDamage": 0.702,
+        "shrapnelChance": 0.486,
+        "fractureChance": 0.378,
+        "internalBleed": 13.5,
+        "brainDamage": 27,
+        "disfigureChance": 1.08
+      },
+      "knockback": 3.24,
+      "muzzleRise": 4.9,
+      "verticalSpread": 0.0011,
+      "loudness": 6,
+      "conditionLoss": 0.0023,
+      "casingSprite": "../makeshiftrifle/556roundCasing",
+      "minigameCasingSprite": "../makeshiftrifle/uiEject556roundCasing"
+    },
+    {
+      "round": "nf.556piercing",
+      "casingSprite": "../makeshiftrifle/556piercingCasing",
+      "minigameCasingSprite": "../makeshiftrifle/uiEject556piercingCasing",
+      "structureDamage": 162,
+      "animalDamage": 108,
+      "playerDamage": {
+        "traumaAmount": 5.94,
+        "pain": 81,
+        "adrenaline": 40.5,
+        "skinDamage": 32.4,
+        "muscleDamage": 97.2,
+        "bleedAmount": 21.6,
+        "wearableDamage": 0.756,
+        "shrapnelChance": 0.378,
+        "fractureChance": 0.324,
+        "internalBleed": 13.5,
+        "brainDamage": 27,
+        "disfigureChance": 1.08
+      },
+      "knockback": 3.24,
+      "muzzleRise": 4.9,
+      "verticalSpread": 0.0011,
+      "loudness": 6,
+      "conditionLoss": 0.0023
+    }
+  ],
+  "desiredGasTime": 0.1875,
+  "spawnUnracked": true,
+  "fireModes": [
+    0,
+    2,
+    3
+  ],
+  "magazineType": [
+    "basewars.bwdmr11"
+  ],
+  "barrelOffset": 0.12,
+  "normalTexturePath": "normal",
+  "rackedTexturePath": "racked",
+  "rackAudioPath": "../nf.mp5/rack.ogg",
+  "unrackAudioPath": "../nf.mp5/unrack.ogg",
+  "bulletsSpritesPath": [
+    "../../Resources/bulletEmpty",
+    "../../Resources/bulletCasing",
+    "../makeshiftrifle/556roundIcon",
+    "../makeshiftrifle/556piercingIcon"
+  ],
+  "magazineTexturesPath": {
+    "basewars.bwdmr11mag20": "mounted"
+  },
+  "ppu": 51
+}

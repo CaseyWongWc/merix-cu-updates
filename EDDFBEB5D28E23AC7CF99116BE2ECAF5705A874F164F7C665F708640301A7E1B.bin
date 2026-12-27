@@ -1,0 +1,93 @@
+{
+  "category": "unobtainable",
+  "slotRotation": -90,
+  "spawnFrequency": 0,
+  "milkyCanSell": false,
+  "craftable": false,
+  "recognition": 10,
+  "fullName": "BW Rifle-487",
+  "description": "Blue steel with a short vertical grip and 30-round box. Select semi or auto. Fixed rate without Thunderer.",
+  "weight": 3.23,
+  "value": 120,
+  "feedType": "Magazine",
+  "internalCapacity": 1,
+  "ammoTypes": [
+    {
+      "round": "556round",
+      "structureDamage": 180,
+      "animalDamage": 180,
+      "playerDamage": {
+        "traumaAmount": 7.92,
+        "pain": 86.4,
+        "adrenaline": 43.2,
+        "skinDamage": 57.6,
+        "muscleDamage": 108,
+        "bleedAmount": 32.4,
+        "wearableDamage": 0.936,
+        "shrapnelChance": 0.648,
+        "fractureChance": 0.504,
+        "internalBleed": 18,
+        "brainDamage": 36,
+        "disfigureChance": 1.44
+      },
+      "knockback": 4.32,
+      "muzzleRise": 5.3,
+      "verticalSpread": 0.0015,
+      "loudness": 6,
+      "conditionLoss": 0.0026,
+      "casingSprite": "../makeshiftrifle/556roundCasing",
+      "minigameCasingSprite": "../makeshiftrifle/uiEject556roundCasing"
+    },
+    {
+      "round": "nf.556piercing",
+      "casingSprite": "../makeshiftrifle/556piercingCasing",
+      "minigameCasingSprite": "../makeshiftrifle/uiEject556piercingCasing",
+      "structureDamage": 216,
+      "animalDamage": 144,
+      "playerDamage": {
+        "traumaAmount": 7.92,
+        "pain": 108,
+        "adrenaline": 54,
+        "skinDamage": 43.2,
+        "muscleDamage": 129.6,
+        "bleedAmount": 28.8,
+        "wearableDamage": 1.008,
+        "shrapnelChance": 0.504,
+        "fractureChance": 0.432,
+        "internalBleed": 18,
+        "brainDamage": 36,
+        "disfigureChance": 1.44
+      },
+      "knockback": 4.32,
+      "muzzleRise": 5.3,
+      "verticalSpread": 0.0015,
+      "loudness": 6,
+      "conditionLoss": 0.0026
+    }
+  ],
+  "desiredGasTime": 0.166667,
+  "spawnUnracked": true,
+  "fireModes": [
+    0,
+    2,
+    3
+  ],
+  "magazineType": [
+    "basewars.bwrifle487"
+  ],
+  "barrelOffset": 0.12,
+  "normalTexturePath": "normal",
+  "rackedTexturePath": "racked",
+  "rackAudioPath": "../nf.mp5/rack.ogg",
+  "unrackAudioPath": "../nf.mp5/unrack.ogg",
+  "bulletsSpritesPath": [
+    "../../Resources/bulletEmpty",
+    "../../Resources/bulletCasing",
+    "../makeshiftrifle/556roundIcon",
+    "../makeshiftrifle/556piercingIcon"
+  ],
+  "magazineTexturesPath": {
+    "basewars.bwrifle487mag30": "mounted"
+  },
+  "ppu": 51
+}
