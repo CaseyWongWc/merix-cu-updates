@@ -1,4 +1,4 @@
-# Merix Online 1.3.1
+# Merix Online 1.3.2
 
 **[Download the Windows launcher](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip)** · [SHA-256 checksum](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Update.zip.sha256)
 
@@ -9,7 +9,7 @@ For **Casualties: Unknown 1.1.0**, BepInEx, [Together 5.5.11](https://github.com
 - **Gun controls** now supports [New Firearms 2.0.6 and Gun Minigame 1.0.4](https://www.nexusmods.com/scavprototype/mods/122?tab=files) with CuHotbar 1.1.4. This refresh covers magazine selection, counts, the HUD, guest loading and rearming after changing layers or rejoining. The five weapon packs keep their existing files and item IDs.
 - **Host magazine refill** is optional. Install Gun controls first, check again, then select the refill add-on on the host. Fresh installs default to off. Existing settings are preserved.
 - **NPC sync 0.1.4** and **Together lifecycle fixes 1.0.6** support the full [More NPCs Expanded 1.16.2.0](https://www.nexusmods.com/scavprototype/mods/1300?tab=files) setup. Keep all matching files together. Skip both rows if you don't use it.
-- **Launcher 1.3.1** refreshes Quick Check and retires the old NPC import. If you're using 1.3.0, you can still check the signed channel. Extract 1.3.1 into a fresh folder for the new checks.
+- **Launcher 1.3.2** automatically uses the GitHub ZIP on temporary server errors, refreshes Quick Check and retires the old NPC import. If you're using 1.3.0 or 1.3.1, you can still check the signed channel. Extract 1.3.2 into a fresh folder for the new checks.
 
 ### Update an existing setup
 
