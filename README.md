@@ -4,6 +4,10 @@
 
 For **Casualties: Unknown 1.1.0**, BepInEx, [Together 5.5.11](https://github.com/creaturefeaturelarry/casualties-together/releases/tag/v5.5.11) and its bundled CUCoreLib 1.2.1. You need the game and original mods separately. Back up your setup before switching versions.
 
+## December 29 · 2026.12.29.1
+
+**Hosts** — Back up and close CU, open Merix Online and check for updates. Select **Gun controls** and choose **Update selected**. Keep your current key bindings. The updated host helper adds `!r` and optional hand-swap loading for guests. See [guest magazine loading](#guest-magazine-loading).
+
 ## December 28 · 2026.12.28.1
 
 - **Gun controls** now supports [New Firearms 2.0.6 and Gun Minigame 1.0.4](https://www.nexusmods.com/scavprototype/mods/122?tab=files) with CuHotbar 1.1.4. This refresh covers magazine selection, counts, the HUD, guest loading and rearming after changing layers or rejoining. The five weapon packs keep their existing files and item IDs.
@@ -106,9 +110,12 @@ After a dropped connection, check **Pause → Firearms Controls** or **F3** befo
 
 ## Guest magazine loading
 
-Hold a gun with no magazine in your main hand and a matching loaded magazine in your other hand. Type `!loadmag` in ordinary multiplayer chat, with no spaces. Send it once and wait for the ammo count. Other players can see the message.
+On a host running the updated Gun controls, guests can use Together 5.5.11 with its bundled CUCoreLib 1.2.1. Use normal multiplayer chat. Other players can see these messages.
 
-Use this on a server running the matching Gun controls. It is for inserting a compatible magazine into an empty slot. Chamber separately if needed. Different guest setups may behave differently.
+- **Quick reload** — Hold a gun with its magazine slot empty and type `!r` once. `!loadmag` and `!load mag` still work. The host looks for a compatible loaded magazine in your other hand first, then the fullest match in a direct inventory slot.
+- **Switch Hands** — Type `!mag on` once. With the magazine in your active hand and the gun in the other hand, press Switch Hands (Q by default). If the gun is already active, switch to the magazine first, then back to the gun. Use `!mag off` to stop. Enable again after reconnecting or changing character.
+
+Wait for the ammo count and allow two seconds between loads. Eject an installed magazine before changing it. Rack only if the chamber is empty. Host magazine refill is optional.
 
 ## Quick Check for Windows
 
