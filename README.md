@@ -12,6 +12,17 @@ If **Choose game folder** did nothing, download this ZIP, extract it outside Ste
 
 The Windows launcher ZIP above also includes the repaired page. Existing downloads keep the old page until you download a fresh copy. If your automatic updates are working, you can keep using them. Quick Check handles manual updates without PowerShell. The desktop scripts are unchanged and the signed mod release remains **2026.12.29.1**.
 
+## Optional practice tools for hosts · December 31
+
+**[Download the Firearms preview](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Firearms-Preview.zip)** · [SHA-256 checksum](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Firearms-Preview.zip.sha256)
+
+This is a separate, manual test download. The automatic updater will keep the stable Gun controls files. Update those first. Close CU, back up your setup, then copy one or both preview DLLs into `BepInEx/plugins` on the host. Guests need Together and its bundled CUCoreLib. All options start off.
+
+- **MerixPracticeFill** requires Guest Magazine 0.3.1. In a loaded Steam world with cheats enabled, the host presses **Left Ctrl + Left Shift + Page Down** to turn practice ammo on or off for all guests. Select an empty, unjammed gun with no magazine or chambered round. Hold a matching empty magazine in the other hand and type **`!fill`** in chat. It fills the existing magazine and requests a reload. Supported capacities are 1–100 rounds. Wait 10 seconds between fills.
+- **MerixRunOptions** requires Firearms Controls 0.2.20. In solo play or a Steam host world with cheats enabled, pause and scroll to the bottom of **Firearms Controls** for **No spent casings** and **No new jams**.
+
+Test with spare items. The switches were tested in-game, and the refill checks ran in simulation. Live firing effects and guest ammo synchronization still need verification. To remove the preview, close CU and remove only these two add-on DLLs. Keep the normal Gun controls files.
+
 ## December 29 · 2026.12.29.1
 
 **Hosts** — Back up and close CU, open Merix Online and check for updates. Select **Gun controls** and choose **Update selected**. Keep your current key bindings. The updated host helper adds `!r` and optional hand-swap loading for guests. See [guest magazine loading](#guest-magazine-loading).
