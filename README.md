@@ -10,18 +10,18 @@ For **Casualties: Unknown 1.1.0**, BepInEx, [Together 5.5.11](https://github.com
 
 If **Choose game folder** did nothing, download this ZIP, extract it outside Steam, and open **Merix Quick Check.html** in Edge or Chrome. Close CU before updating. In Steam, right-click Casualties Unknown, select **Manage → Browse local files**, and choose that folder in Quick Check. Save the recovery ZIP before applying a patch. Keep recovery files private.
 
-The Windows launcher ZIP above also includes the repaired page. Existing downloads keep the old page until you download a fresh copy. If your automatic updates are working, you can keep using them. Quick Check handles manual updates without PowerShell. The desktop scripts are unchanged and the signed mod release remains **2026.12.29.1**.
+The Windows launcher ZIP above also includes the repaired page. Existing downloads keep the old page until you download a fresh copy. If your automatic updates are working, you can keep using them. Quick Check handles manual updates without PowerShell. The desktop scripts are unchanged and the new signed mod release is **2026.12.31.1**.
 
 ## Optional practice tools for hosts · December 31
 
 **[Download the Firearms preview](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Firearms-Preview.zip)** · [SHA-256 checksum](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Firearms-Preview.zip.sha256)
 
-This is a separate, manual test download. The automatic updater will keep the stable Gun controls files. Update those first. Close CU, back up your setup, then copy one or both preview DLLs into `BepInEx/plugins` on the host. Guests need Together and its bundled CUCoreLib. All options start off.
+Close CU and back up your setup. In the updater, update **Gun controls** first and check again. Choose **Practice Fill** or **Casing and jam switches** and click **Update selected**. Each preview needs a manual first selection. If you prefer the ZIP above, copy the DLLs you want into the host folder `BepInEx/plugins` once. Guests need Together and its bundled CUCoreLib. All options start off.
 
 - **MerixPracticeFill 0.1.1** requires Guest Magazine 0.3.1. In a loaded Steam world with cheats enabled, the host presses **Left Ctrl + Left Shift + Page Down** to turn practice ammo on or off for all guests. Select an empty, unjammed gun with no magazine or chambered round. Hold a matching empty magazine in the other hand and type **`!f`** or **`!fill`** in chat. It fills the existing magazine and requests a reload. Supported capacities are 1–100 rounds. Both commands share a 10-second cooldown. Rack the gun if the chamber is empty.
 - **MerixRunOptions 0.1.1** requires Firearms Controls 0.2.20. In solo play or a Steam host world with cheats enabled, pause and scroll to the bottom of **Firearms Controls** for **No spent casings** and **No new jams**.
 
-If you have Practice Fill 0.1.0, replace `MerixPracticeFill.dll`. Keep one copy of each add-on. To undo, close CU and remove only the preview DLLs.
+If updating manually from Practice Fill 0.1.0, replace `MerixPracticeFill.dll`. Keep one copy of each add-on. To undo, close CU and remove only the preview DLLs.
 
 A Together guest tested both commands with a BWSR1 and a matching empty magazine. Each command loaded 12/12. Normal ejection returned the full magazine. The host firing test confirmed casing suppression. **No new jams** still needs a test with a worn gun. Test with spare items.
 
