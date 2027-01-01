@@ -4,6 +4,14 @@
 
 For **Casualties: Unknown 1.1.0**, BepInEx, [Together 5.5.11](https://github.com/creaturefeaturelarry/casualties-together/releases/tag/v5.5.11) and its bundled CUCoreLib 1.2.1. You need the game and original mods separately. Back up your setup before switching versions.
 
+## December 31 · Windows folder picker fix
+
+**[Download Merix Quick Check](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Quick-Check.zip)** · [SHA-256 checksum](https://raw.githubusercontent.com/CaseyWongWc/merix-cu-updates/main/Merix-Quick-Check.zip.sha256)
+
+If **Choose game folder** did nothing, download this ZIP, extract it outside Steam, and open **Merix Quick Check.html** in Edge or Chrome. Close CU before updating. In Steam, right-click Casualties Unknown, select **Manage → Browse local files**, and choose that folder in Quick Check. Save the recovery ZIP before applying a patch. Keep recovery files private.
+
+The Windows launcher ZIP above also includes the repaired page. Existing downloads keep the old page until you download a fresh copy. If your automatic updates are working, you can keep using them. Quick Check handles manual updates without PowerShell. The desktop scripts are unchanged and the signed mod release remains **2026.12.29.1**.
+
 ## December 29 · 2026.12.29.1
 
 **Hosts** — Back up and close CU, open Merix Online and check for updates. Select **Gun controls** and choose **Update selected**. Keep your current key bindings. The updated host helper adds `!r` and optional hand-swap loading for guests. See [guest magazine loading](#guest-magazine-loading).
@@ -173,3 +181,4 @@ These files come from their authors. This launcher checks against a signed list 
 Keep **MerixUpdates** and **MerixMenu/LocalState** for local backups. After an interrupted switch choose **Finish switch** before playing. Use **Restore last update** for the active setup to undo a mod update. Keep backups of your own saves. Share the download link, never your game folders or personal data.
 
 Updates are signed and downloaded by file hash. This launcher has no background service. It does not automatically join a lobby, install unknown mods from another player, or upload your local files.
+
